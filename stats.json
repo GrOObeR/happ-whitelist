@@ -2,41 +2,41 @@
   "sources": [
     {
       "source": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
-      "valid": 137,
-      "added": 137,
+      "valid": 117,
+      "added": 117,
       "ok": true
     },
     {
       "source": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
-      "valid": 53,
-      "added": 43,
+      "valid": 10,
+      "added": 10,
       "ok": true
     },
     {
       "source": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt",
-      "valid": 53,
-      "added": 6,
+      "valid": 10,
+      "added": 5,
       "ok": true
     },
     {
       "source": "https://raw.githubusercontent.com/hussaroff/lte-universal-checked/main/whitelist.txt",
-      "valid": 87,
-      "added": 80,
+      "valid": 89,
+      "added": 76,
       "ok": true
     },
     {
       "source": "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.txt",
-      "valid": 91,
-      "added": 72,
+      "valid": 21,
+      "added": 21,
       "ok": true
     }
   ],
-  "input_unique_configurations": 338,
-  "input_unique_endpoints_host_port": 99,
-  "main_configurations": 229,
-  "main_unique_endpoints_host_port": 99,
-  "tcp_endpoints_reachable_from_github": 95,
-  "tcp_endpoints_tested_from_github": 99,
-  "tcp_configs": 214,
+  "input_unique_configurations": 229,
+  "input_unique_endpoints_host_port": 73,
+  "main_configurations": 172,
+  "main_unique_endpoints_host_port": 73,
+  "tcp_endpoints_reachable_from_github": 71,
+  "tcp_endpoints_tested_from_github": 73,
+  "tcp_configs": 169,
   "note": "TCP success from GitHub is not a VLESS/Reality check and does not imply connectivity from mobile networks in Russia"
 }
